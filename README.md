@@ -22,8 +22,6 @@ The project follows a progressive engineering approach, beginning with fundament
 
 ### Main Modelling Areas
 
-| Tyre Dynamics |
-|:---------:|
 | Longitudinal and lateral forces |
 | Slip ratio and slip angle |
 | Pacejka Magic Formula
