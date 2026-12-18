@@ -41,17 +41,4 @@ The model has been simulated under three driving manoeuvres:
 - **Braking:** Braking forces and forward load transfer.
 - **Steering:** Lateral tyre forces, yaw response and lateral load transfer.
 
-## Simulation Results
-
-### Acceleration
-![Acceleration Results](Figures/acceleration_results.png)
-
-### Braking
-![Braking Results](Figures/braking_results.png)
-
-### Steering
-![Steering Results](Figures/steering_results.png)
-
----
-
 > **Project Status:** The current simplified tyre dynamics model has been implemented and simulated for acceleration, braking and steering scenarios. Numerical consistency checks have been performed. Experimental validation against measured tyre or vehicle data remains future work.
